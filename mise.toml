@@ -32,10 +32,10 @@ gnu-grep = "latest"
 # Task runner alias
 
 [tasks.build]
-run = "cargo build --release"
+run = "just build-wasm"
 
 [tasks.test]
-run = "cargo test"
+run = "cargo test --manifest-path wasm/Cargo.toml"
 
 [tasks.lint]
 run = "bun install --frozen-lockfile && bunx --no-install --bun prettier --check ."
